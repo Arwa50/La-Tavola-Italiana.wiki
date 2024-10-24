@@ -8,6 +8,6 @@
 - Login required for placing orders.
 - Reserve tables at the restaurant.
 - Choose between delivery or pickup.
-[Get Started](https://github.com/Arwa50/La-Tavola-Italiana/wiki/Doc)
+[More detiles](https://github.com/Arwa50/La-Tavola-Italiana/wiki/Doc)
 
 
